@@ -1,0 +1,7 @@
+satya.k | MRI_SCAN | HEALTHY
+satya.k | MRI_SCAN | DETECTED
+satya.k | MRI_SCAN | ATROPHY OBSERVED
+satya.k | MRI_SCAN | DETECTED
+satya.k | MRI_SCAN | DETECTED
+satya.k | MRI_SCAN | DETECTED
+
